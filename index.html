@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IEQ Porto do Mocajutuba</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lucide/0.263.0/lucide.min.js"></script>
+    <style>
+        :root {
+            --primary: #003366;
+            --secondary: #cc0000;
+            --light: #f4f4f9;
+            --dark: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light);
+            color: var(--dark);
+        }
+
+        header {
+            background-color: var(--primary);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 4px solid var(--secondary);
+        }
+
+        .container {
+            padding: 20px;
+            max-width: 500px;
+            margin: auto;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        h2 { color: var(--primary); margin-top: 0; }
+
+        input, textarea, button {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+        }
+
+        button {
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover { background-color: var(--secondary); }
+
+        .social-links {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        .btn-social {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            text-decoration: none;
+            color: white;
+            padding: 10px;
+            border-radius: 8px;
+            font-size: 14px;
+        }
+
+        .insta { background: #E1306C; }
+        .yt { background: #FF0000; }
+        .wpp { background: #25D366; }
+        .pix-box { background: #eee; padding: 10px; border-radius: 8px; text-align: center; border: 2px dashed var(--primary); }
+
+        .map-container iframe {
+            width: 100%;
+            height: 200px;
+            border-radius: 8px;
+            border: none;
+        }
+
+        .pastores { font-size: 0.9em; line-height: 1.6; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>IEQ Porto</h1>
+    <p>Quadrangular Mocajutuba</p>
+</header>
+
+<div class="container">
+
+    <div class="card" id="login-section">
+        <h2>Acesso</h2>
+        <input type="email" placeholder="E-mail">
+        <input type="password" placeholder="Senha">
+        <button onclick="alert('Login realizado (simulação)')">Entrar</button>
+    </div>
+
+    <div class="card">
+        <h2>Pedido de Oração</h2>
+        <textarea placeholder="Escreva seu pedido aqui..." rows="4"></textarea>
+        <button onclick="alert('Pedido enviado com sucesso!')">Enviar Pedido</button>
+    </div>
+
+    <div class="card">
+        <h2>Bíblia Sagrada</h2>
+        <p>Acesse a palavra de Deus a qualquer momento.</p>
+        <button onclick="window.location.href='https://www.bibliaonline.com.br/'">Abrir Bíblia Online</button>
+    </div>
+
+    <div class="card">
+        <h2>Conecte-se conosco</h2>
+        <div class="social-links">
+            <a href="https://instagram.com/ieq_porto_" class="btn-social insta">Instagram</a>
+            <a href="https://youtube.com/@ieqporto" class="btn-social yt">YouTube</a>
+            <a href="https://wa.me/5598991972396" class="btn-social wpp">WhatsApp</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Dízimos e Ofertas</h2>
+        <p>Chave PIX (E-mail):</p>
+        <div class="pix-box">
+            <strong>ieqporto@outlook.com</strong>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Onde Estamos</h2>
+        <p>Av. Principal, 500 - Porto do Mocajutuba</p>
+        <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3985.8647!2d-44.15!3d-2.5!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMsKwMzAnMDAuMCJTIDQ0wrAwOScwMC4wIlc!5e0!3m2!1spt-BR!2sbr!4v1234567890"></iframe>
+        </div>
+    </div>
+
+    <div class="card pastores">
+        <h2>Nossa Liderança</h2>
+        <p><strong>Pastor Titular:</strong> Patrick Santos</p>
+        <p><strong>Pastores Auxiliares:</strong><br>
+        Pra. Rhayanne Santos<br>
+        Pra. Eriana Matias<br>
+        Pr. Araújo</p>
+    </div>
+
+</div>
+
+<footer style="text-align: center; padding: 20px; color: #888; font-size: 12px;">
+    © 2026 IEQ Porto do Mocajutuba
+</footer>
+
+</body>
+</html>
